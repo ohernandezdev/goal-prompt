@@ -1,0 +1,8 @@
+goal-prompt length check (UTF-16 code units, CRLF->LF, trimmed, /goal line included)
+  /goal           6
+  Goal          100
+  Output        256
+  Acceptance    236
+  Limits        312
+  total         910 / 4000 (target 3800)
+OK: 910 <= 3800
