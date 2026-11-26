@@ -1,0 +1,15 @@
+{
+  "name": "goal-prompt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill: turns a rough draft into a /goal prompt and guarantees it fits in 4000 characters.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "check": "node skills/goal-prompt/scripts/check-length.mjs"
+  }
+}
